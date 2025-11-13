@@ -7,7 +7,7 @@ This project implements a content-aware adaptive visual tokenization method for 
 
 ## Proposed Model Diagram
 
-![Adaptive Tokenization Diagram](ats_diagram_boxes.jpg)
+![Adaptive Tokenization Diagram](diagram.jpg)
 
 ---
 

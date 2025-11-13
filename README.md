@@ -11,7 +11,7 @@ This project implements a content-aware adaptive visual tokenization method for 
 
 ---
 
-## Instructions to Run (Start to End)
+## Instructions to Run
 
 ### 1. Install Dependencies
 ```bash
